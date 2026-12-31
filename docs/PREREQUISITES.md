@@ -187,6 +187,9 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 # git
 winget install Git.Git
+
+# Rust/cargo (for the Rust recipe runner)
+winget install Rustlang.Rustup
 ```
 
 #### Using Chocolatey
@@ -203,6 +206,9 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 # git
 choco install git
+
+# Rust/cargo (for the Rust recipe runner)
+choco install rustup.install
 ```
 
 #### Verify Installation
@@ -212,6 +218,7 @@ node --version   # Should show v18.x or higher
 npm --version    # Should show 9.x or higher
 uv --version     # Should show version info
 git --version    # Should show 2.x or higher
+cargo --version  # Should show 1.70 or higher
 ```
 
 #### Windows Feature Compatibility
